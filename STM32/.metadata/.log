@@ -16,3 +16,12 @@ Command-line arguments:  -os win32 -ws win32 -arch x86_64
 
 !ENTRY org.eclipse.cdt.core 1 0 2026-07-28 14:19:30.793
 !MESSAGE Indexed 'Dummy' (21 sources, 83 headers) in 5.7 sec: 5,572 declarations; 28,748 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0058%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-28 14:34:23.713
+!MESSAGE Indexed 'First_STM32_Project' (21 sources, 83 headers) in 3.76 sec: 5,572 declarations; 28,748 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0058%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-28 14:58:20.706
+!MESSAGE Indexed 'Second_STM32_Projecct' (30 sources, 95 headers) in 5.74 sec: 9,309 declarations; 71,786 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0025%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-28 15:29:26.726
+!MESSAGE Indexed 'UART_Project' (30 sources, 95 headers) in 6.82 sec: 9,309 declarations; 71,786 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0025%)
